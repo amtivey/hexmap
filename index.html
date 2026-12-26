@@ -278,6 +278,24 @@
       gap: 16px;
     }
 
+    .sidebar-footer {
+      flex-shrink: 0;
+      padding: 8px 16px;
+      border-top: 1px solid var(--border-color);
+      font-size: 11px;
+      text-align: center;
+      color: var(--text-muted);
+    }
+
+    .sidebar-footer a {
+      color: inherit;
+      text-decoration: underline;
+    }
+
+    .sidebar-footer a:hover {
+      color: var(--gold-accent);
+    }
+
     /* SECTION CARDS */
     .section-card {
       background-color: var(--bg-card);
@@ -743,6 +761,10 @@
           Clicking an empty space creates a new tile. The first tile you create automatically becomes origin <strong>(0,0)</strong>!
         </p>
       </div>
+
+      <footer class="sidebar-footer">
+        &copy; 2026 Mat Tivey &middot; <a href="https://github.com/amtivey/hexmap/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License</a>
+      </footer>
     </aside>
 
   </div>

@@ -58,3 +58,7 @@ A lightweight, zero-dependency, interactive HTML5 hex map maker designed specifi
 | `Delete` / `Backspace` | Delete selected tile |
 | `Scroll Wheel` | Zoom in / out towards cursor |
 | `Right / Middle Drag` | Pan map |
+
+## Licence
+
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Mat Tivey.
